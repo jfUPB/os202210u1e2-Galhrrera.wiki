@@ -26,7 +26,7 @@ Basicamente:
 * Se instanciará un canalYT y un suscriptor 8o varios)
 * Se agregarán al canalYT el o los suscriptores creados
 * Se llama al metodo de canalYT que _sube un nuevo video_, el cual, llamará a los métodos correspondientes para las notificaciones a los suscriptores (se llamará al método notificar de la interfaz del observador, el cual llama al método de notificación de cada uno de los suscriptores en en canalYT)
-* EL suscriptor verá el video del canal.
+* El suscriptor verá el video del canal.
 
 Por supuesto, estos pasos se verán reflejados como texto en la consola.
 
