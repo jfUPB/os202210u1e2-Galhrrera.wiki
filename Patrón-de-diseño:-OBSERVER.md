@@ -17,4 +17,11 @@ El observable, o publisher (subject), requiere de algún método para registrar 
 
 ## Observable
 
+Cada objeto observable tiene _adentro_ a los observadores en una estructura de datos, por lo tanto, los observadores son accesibles desde el observable. Esto permite que más adelante se pueda aplicar la lógica para poder notificarlos.
 
+El observable tiene métodos para añadir más observadores y para notificarles los cambios de estado
+
+## Observador
+Está _observando_ al observable y, tiene implementado un método para recibir las notificaciones por parte del observable o publicador.
+
+Cuandos e construye un observador, el publicador u observable se pasa como parámetro, con el propósito de poder luego obtener la información del observable a través del observador. De esta forma, cada vez que recibe una notificación, puede obtener la información del nuevo estado del publicador
