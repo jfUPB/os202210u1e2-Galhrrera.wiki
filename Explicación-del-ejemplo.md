@@ -31,7 +31,7 @@ Basicamente:
 Por supuesto, estos pasos se verán reflejados como texto en la consola.
 
 ### El resultado de la ejecución
-[Ejecución del programa](Evidencias - wiki Evaluacion 2 de la unidad 1/Ejecución del programa.png)
+![Ejecución del programa](https://github.com/jfUPB/os202210u1e2-Galhrrera/blob/main/Evidencias%20-%20wiki%20Evaluacion%202%20de%20la%20unidad%201/Ejecuci%C3%B3n%20del%20programa.png)
 
 
 
