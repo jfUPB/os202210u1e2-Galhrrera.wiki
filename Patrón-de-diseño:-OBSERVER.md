@@ -24,4 +24,4 @@ El observable tiene métodos para añadir más observadores y para notificarles 
 ## Observador
 Está _observando_ al observable y, tiene implementado un método para recibir las notificaciones por parte del observable o publicador.
 
-Cuandos e construye un observador, el publicador u observable se pasa como parámetro, con el propósito de poder luego obtener la información del observable a través del observador. De esta forma, cada vez que recibe una notificación, puede obtener la información del nuevo estado del publicador
+Cuandos se construye un observador, el publicador u observable se pasa como parámetro, con el propósito de poder luego obtener la información del observable a través del observador. De esta forma, cada vez que recibe una notificación, puede obtener la información del nuevo estado del publicador
