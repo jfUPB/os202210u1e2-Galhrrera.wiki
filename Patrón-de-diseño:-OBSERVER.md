@@ -8,7 +8,10 @@ En el patrón observer aparecen básicamente 2 _roles_:
 1. **Observable (Sujeto o Publicador)** 
 2. **Observador**
 
-[Diagrama de clase del patrón observer](/home/galhrrera/Deskto…acion 2 de la unidad 1)
+
+##Diagrama de clase para el patrón observer
+
+[Diagrama de clase del patrón observer - caso general](https://ibb.co/f8MhbmR)
 
 
 ## Observable
