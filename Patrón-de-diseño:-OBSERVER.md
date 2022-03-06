@@ -11,7 +11,8 @@ En el patrón observer aparecen básicamente 2 _roles_:
 
 ##Diagrama de clase para el patrón observer
 
-[Diagrama de clase del patrón observer - caso general](https://ibb.co/f8MhbmR)
+![Diagrama de clase del patrón observer - caso general](https://ibb.co/f8MhbmR)
+
 
 
 ## Observable
