@@ -1,6 +1,6 @@
 Una vez clonado el repositorio, se utilizará **GCC** para realizar la compilación del programa en **C**
 
-Es necesario utilizar el comando ('gcc -Wall -c [nombre_archivo.c] -o [nombre_archivo.o]') para cada uno de los archivos **.c** del repositorio. Estos archivos son:
+Es necesario utilizar el comando `gcc -Wall -c [nombre_archivo.c] -o [nombre_archivo.o]` para cada uno de los archivos **.c** del repositorio. Estos archivos son:
 
 * main.c
 * canalYT.c
@@ -10,7 +10,7 @@ Es necesario utilizar el comando ('gcc -Wall -c [nombre_archivo.c] -o [nombre_ar
 
 Es necesario ingresar la ruta relativa de cada uno de los archivos en _[nombre_archivo.c]_
 
-ejemplo: **_gcc -Wall -c ejemplo/modelos/suscriptor.c -o suscriptor.o_** para crear el **.o** del suscriptor.
+ejemplo: `gcc -Wall -c ejemplo/modelos/suscriptor.c -o suscriptor.o` para crear el **.o** del suscriptor.
 
 Luego de ejecutar este comando para todos los archivos **.c**, será posible ver entonces los archivos**.o** correspondientes:
 
