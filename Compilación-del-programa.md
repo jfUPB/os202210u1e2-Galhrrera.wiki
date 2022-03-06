@@ -1,0 +1,1 @@
+Una vez clonado el repositorio, se utilizará **GCC** para realizar la compilación del programa en **C**
