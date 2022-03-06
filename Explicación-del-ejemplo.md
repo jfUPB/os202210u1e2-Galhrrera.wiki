@@ -23,7 +23,7 @@ En el folder [ejemplo](https://github.com/jfUPB/os202210u1e2-Galhrrera/tree/main
 ### El ejemplo
 
 Basicamente:
-* Se instanciará un canalYT y un suscriptor 8o varios)
+* Se instanciará un canalYT y un suscriptor o varios)
 * Se agregarán al canalYT el o los suscriptores creados
 * Se llama al metodo de canalYT que _sube un nuevo video_, el cual, llamará a los métodos correspondientes para las notificaciones a los suscriptores (se llamará al método notificar de la interfaz del observador, el cual llama al método de notificación de cada uno de los suscriptores en en canalYT)
 * El suscriptor verá el video del canal.
