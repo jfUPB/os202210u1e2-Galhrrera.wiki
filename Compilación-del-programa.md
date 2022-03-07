@@ -21,7 +21,7 @@ Luego de ejecutar este comando para todos los archivos **.c**, será posible ver
 * observer.o
 * subject.o
 
-Luego, para terminar el proceso de compilación, es necesario utilizar el comando `gcc -Wall canalYT.o main.o observer.o suscriptor.o function-pointer.o subject.o -o [nombre_ejecutable]` para generar el ejecutable del programa.
+Luego, para terminar el proceso de compilación, es necesario utilizar el comando `gcc -Wall canalYT.o main.o observer.o suscriptor.o subject.o -o [nombre_ejecutable]` para generar el ejecutable del programa.
 
 Con esto, tendremos compilado el progama y habremos creado un archivo con el que se podrá ejecutar.
 
@@ -31,7 +31,7 @@ Si desea ejecutar el programa entonces solo tendrá que ir a la consola e ingres
 
 ### Creación de ejecutable
 
-`gcc -Wall canalYT.o main.o observer.o suscriptor.o function-pointer.o subject.o -o app`
+`gcc -Wall canalYT.o main.o observer.o suscriptor.o subject.o -o app`
 
 ### Ejecución
 
